@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ZARA HELMET — premium motorcycle helmets and riding gear." />
+  <title>ZARA HELMET | Premium Riding Gear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announcement">FREE SHIPPING ON ORDERS ABOVE ₹999 • EASY RETURNS • SECURE CHECKOUT</div>
+
+  <header class="header">
+    <button class="icon-btn menu-btn" aria-label="Open menu">☰</button>
+    <a class="brand" href="#"><span>ZARA</span> HELMET</a>
+    <nav class="desktop-nav">
+      <a href="#shop">Helmets</a>
+      <a href="#categories">Categories</a>
+      <a href="#featured">New Arrivals</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+      <button class="cart-btn" id="cartBtn" aria-label="Cart">🛒 <b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#shop">Helmets</a>
+    <a href="#categories">Categories</a>
+    <a href="#featured">New Arrivals</a>
+    <a href="#about">About ZARA HELMET</a>
+  </div>
+
+  <div class="search-panel" id="searchPanel">
+    <input id="searchInput" type="search" placeholder="Search helmets, riding gear..." />
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">ZARA HELMET • 2026 COLLECTION</p>
+        <h1>RIDE SAFE.<br><span>LOOK BOLD.</span></h1>
+        <p>Premium helmets built for everyday riders who want protection, comfort and a sharp road presence.</p>
+        <a class="primary-btn" href="#shop">SHOP NOW <span>→</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="helmet-orb"><span>🪖</span></div>
+        <div class="speed-line line-1"></div>
+        <div class="speed-line line-2"></div>
+        <div class="hero-tag">ZARA<br><small>RIDE SERIES</small></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><strong>ISI / DOT</strong><span>Safety-first options</span></div>
+      <div><strong>7-DAY</strong><span>Easy returns</span></div>
+      <div><strong>COD</strong><span>Available on eligible orders</span></div>
+      <div><strong>SUPPORT</strong><span>WhatsApp assistance</span></div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">SHOP YOUR STYLE</p>
+          <h2>Explore Categories</h2>
+        </div>
+      </div>
+      <div class="category-grid">
+        <button class="category-card active" data-category="All"><span>🏍️</span><b>All Helmets</b><small>Everyday to premium</small></button>
+        <button class="category-card" data-category="Full Face"><span>🪖</span><b>Full Face</b><small>Maximum coverage</small></button>
+        <button class="category-card" data-category="Open Face"><span>⚡</span><b>Open Face</b><small>City riding comfort</small></button>
+        <button class="category-card" data-category="Modular"><span>🔥</span><b>Modular</b><small>Versatile riding</small></button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="shop">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">ZARA HELMET STORE</p>
+          <h2>Featured Helmets</h2>
+        </div>
+        <div class="sort-wrap">
+          <button id="filterBtn" class="outline-btn">☷ Filter</button>
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="promo">
+      <div>
+        <p class="eyebrow">NEW RIDER DROP</p>
+        <h2>Gear up for your next ride.</h2>
+        <p>Save more when you build your riding setup with ZARA HELMET.</p>
+      </div>
+      <a class="primary-btn" href="#shop">EXPLORE COLLECTION</a>
+    </section>
+
+    <section class="section about" id="about">
+      <p class="eyebrow">WHY ZARA HELMET</p>
+      <h2>Protection with personality.</h2>
+      <p>We curate riding essentials with a focus on dependable protection, comfortable fit and a clean, modern look. Product specifications and certifications should always be checked on the individual product listing before purchase.</p>
+      <div class="feature-row">
+        <div><span>01</span><b>Safety focused</b><small>Choose certified products for your riding needs.</small></div>
+        <div><span>02</span><b>Rider comfort</b><small>Fit, ventilation and weight matter on every ride.</small></div>
+        <div><span>03</span><b>Fast support</b><small>Message us for product and order assistance.</small></div>
+      </div>
+    </section>
+  </main>
+
+  <a class="whatsapp" href="https://wa.me/919999999999?text=Hi%20ZARA%20HELMET%2C%20I%20want%20help%20with%20a%20helmet." target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+
+  <nav class="bottom-nav">
+    <a href="#">⌂<span>Home</span></a>
+    <a href="#shop">◉<span>Shop</span></a>
+    <a href="#categories">◇<span>Categories</span></a>
+    <button id="bottomCart">🛒<span>Cart</span></button>
+  </nav>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-head"><h3>Your Cart</h3><button id="closeCart">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div><span>Subtotal</span><strong id="cartTotal">₹0</strong></div>
+      <button class="primary-btn full" id="checkoutBtn">PROCEED TO CHECKOUT</button>
+      <small>Checkout is a demo. Connect your preferred payment/order service before taking live orders.</small>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+  <script src="App.js"></script>
+</body>
+</html>
